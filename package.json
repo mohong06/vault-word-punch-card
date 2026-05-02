@@ -1,0 +1,23 @@
+{
+  "name": "vault-word-punch-card",
+  "version": "1.0.0",
+  "description": "An Obsidian plugin that counts effective Markdown words across a vault and renders a daily writing punch-card.",
+  "main": "main.js",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check src/main.js",
+    "release:check": "node scripts/release-check.mjs"
+  },
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "word-count",
+    "writing",
+    "habit-tracker",
+    "punch-card"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "obsidian": "^1.5.12"
+  }
+}

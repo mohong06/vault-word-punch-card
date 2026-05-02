@@ -1,0 +1,9 @@
+{
+  "id": "vault-word-punch-card",
+  "name": "Vault Word Punch Card",
+  "version": "1.0.0",
+  "minAppVersion": "1.2.0",
+  "description": "Counts effective Markdown words across the vault and shows a motivating daily writing punch-card.",
+  "author": "Vault Word Punch Card Contributors",
+  "isDesktopOnly": false
+}

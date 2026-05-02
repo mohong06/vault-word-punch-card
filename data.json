@@ -1,0 +1,13 @@
+{
+  "goal": 500,
+  "daily": {
+    "2026-05-02": {
+      "startTotal": 0,
+      "currentTotal": 74154,
+      "bestTotal": 74154,
+      "increment": 74154,
+      "checked": true,
+      "updatedAt": "2026-05-02T10:19:24.837Z"
+    }
+  }
+}
